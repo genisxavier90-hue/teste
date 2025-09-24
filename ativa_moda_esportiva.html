@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ativa — Moda Esportiva</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#071026;--card:#0b1220;--accent:#ff6b35;--muted:#94a3b8;--radius:14px;--maxw:1100px;font-family:'Inter',system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#061028 0%, #071a2f 100%);color:#eaf2fb;display:flex;justify-content:center;padding:28px}
+    .wrap{width:100%;max-width:var(--maxw)}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;background:linear-gradient(135deg,#ff7a4a,#ff6b35);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#081228;font-size:20px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .hero{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:24px;border-radius:var(--radius);display:flex;gap:20px;align-items:center}
+    .hero-left{flex:1}
+    .headline{font-size:28px;margin:0 0 8px}
+    .sub{color:var(--muted);margin:0 0 16px}
+    .btn{background:var(--accent);color:#081228;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .card{background:var(--card);padding:12px;border-radius:12px}
+    .card .img{height:160px;border-radius:10px;background:linear-gradient(135deg,#0b2b4a,#07203a);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+    .price{font-weight:700;margin-top:10px}
+    .buy{margin-top:10px;display:flex;gap:8px}
+    .whatsapp{flex:1;background:#25D366;border-radius:10px;border:none;padding:10px 12px;color:#05261b;font-weight:700;cursor:pointer}
+    .contact{background:rgba(255,255,255,0.02);padding:14px;border-radius:12px;margin-top:18px;color:var(--muted)}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:900px){.products{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.hero-right{width:100%}}
+    @media (max-width:520px){.products{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AM</div>
+        <div>
+          <div style="font-weight:700">Ativa Moda Esportiva</div>
+          <div class="muted">Roupa e acessórios desportivos</div>
+        </div>
+      </div>
+      <nav aria-label="Navegação">
+        <a href="#produtos">Produtos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1 class="headline">Ativa — Performance e estilo</h1>
+        <p class="sub">Encontra roupas, calçado e acessórios para o teu treino. Compra rápido via WhatsApp.</p>
+        <button class="btn" onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})">Ver produtos</button>
+      </div>
+      <div class="hero-right">
+        <img src="" alt="" style="width:220px;height:120px;object-fit:contain;opacity:0.9;border-radius:12px;display:block;background:linear-gradient(135deg,#071436,#0b2a4a)">
+      </div>
+    </section>
+
+    <main>
+      <div class="products" id="produtos">
+        <!-- Produtos de exemplo -->
+        <div class="card">
+          <div class="img">T-shirt Ativa</div>
+          <div style="margin-top:10px">T-shirt Técnica Ativa</div>
+          <div class="price">€19,90</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('T-shirt Técnica Ativa','19,90')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img">Leggings</div>
+          <div style="margin-top:10px">Leggings Performance</div>
+          <div class="price">€29,90</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('Leggings Performance','29,90')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img">Tênis</div>
+          <div style="margin-top:10px">Tênis de Treino Ativa</div>
+          <div class="price">€59,90</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('Tênis de Treino Ativa','59,90')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img">Mochila</div>
+          <div style="margin-top:10px">Mochila Desportiva</div>
+          <div class="price">€34,90</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('Mochila Desportiva','34,90')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img">Garrafa</div>
+          <div style="margin-top:10px">Garrafa Térmica 500ml</div>
+          <div class="price">€12,50</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('Garrafa Térmica 500ml','12,50')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img">Boné</div>
+          <div style="margin-top:10px">Boné Ativa</div>
+          <div class="price">€9,90</div>
+          <div class="buy">
+            <button class="whatsapp" onclick="buyWhats('Boné Ativa','9,90')">Comprar no WhatsApp</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact" id="contacto">
+        <h3>Contacto</h3>
+        <p class="muted">Encomendas e dúvidas: envie mensagem para o WhatsApp ou e-mail abaixo.</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/351938594397" target="_blank" rel="noopener">+351 938 594 397</a></p>
+        <p><strong>E-mail:</strong> <a href="mailto:contato@ativamoda.example">contato@ativamoda.example</a></p>
+      </div>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Ativa Moda Esportiva — Loja online (catálogo) • Hospede em GitHub Pages, Netlify ou Vercel.
+    </footer>
+  </div>
+
+  <script>
+    // Número WhatsApp em formato internacional (sem sinais)
+    const WA_NUMBER = '351938594397';
+
+    function buyWhats(product,price){
+      const msg = encodeURIComponent(`Olá! Quero comprar: ${product} (Preço: €${price})\n\nNome: \nMorada (opcional): \nTamanho/Cor (se aplicável): `);
+      const url = `https://wa.me/${WA_NUMBER}?text=${msg}`;
+      window.open(url,'_blank');
+    }
+
+    // Ano automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
